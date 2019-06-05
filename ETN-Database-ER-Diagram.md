@@ -1,0 +1,1 @@
+![ER Diagram](https://github.com/lifewatch/etn-otn-exchange/blob/master/20161122_ETN-DB-presentation.png)
