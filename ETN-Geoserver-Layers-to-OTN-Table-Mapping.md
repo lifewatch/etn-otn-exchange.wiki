@@ -27,9 +27,9 @@ download_date_time | 2019-10-10 12:34:56 | download_date_time
 filename | vr2w_12345_sample.vrl | filename
 comments | Sample data | comments
 
-## Mapping for ETN's Active_deployment_network Geoserver Layer
-The below table shows the columns in OTN's stations table with an example  and shows the equivalent column in ETN's active_deployment_network Geoserver layer.
 
+## Mapping for ETN's Station_project Geoserver Layer
+The below table shows the columns in OTN's stations table with an example  and shows the equivalent column in ETN's station_project Geoserver layer.
 
 Column in OTN | Example row in OTN | Column in ETN
 -- | -- | --
