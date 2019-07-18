@@ -109,3 +109,19 @@ anaesthetic_concentration_in_recirculation   (ppm) | 50.0 | animals.anesthetic_c
 buffer_concentration_in_recirculation   (ppm) | 100.0 | animals.buffer_concentration_in_recirculation
 dissolved_oxygen (ppm) | 9.4 | animals.dissolved_oxygen
 comments | 146 FL mm; 39.04 WT g; pit tag   not attached; tight fit | animals.comments
+
+## Mapping for ETN's Detections Layer
+The below table shows the columns in OTN's detections table with an example and shows the equivalent column in ETN's detections Geoserver layer.
+
+Column in OTN | Example row in OTN | Column in ETN
+-- | -- | --
+date_and_time | 2019-06-14 12:00:00 | datetime
+receiver | VR2W-12345 | receiver
+transmitter | A69-1601-12345 | transmitter
+transmitter_name | null | transmitter_name
+transmitter_serial | null | transmitter_serial
+sensor_value | 45 | sensor_value
+sensor_unit | ADC | sensor_unit
+station_name | null | station_name
+latitude | 12.345 | latitude
+longitude | 1.2345 | longitude
